@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+1. Spec-Driven Development Compliance: Verify that all work follows Constitution → Specs → Plan → Tasks → Implement sequence
+2. Agent Behavior Compliance: Confirm no manual coding by humans, no feature invention beyond spec, and no deviation from approved specifications
+3. Phase Governance Compliance: Ensure no future-phase features leak into current phase
+4. Technology Constraints Compliance: Verify adherence to Python/FastAPI/SQLModel/Neon DB stack (or approved alternatives for specific phases)
+5. Quality Principles Compliance: Confirm clean architecture, separation of concerns, and cloud-native readiness
 
 ## Project Structure
 

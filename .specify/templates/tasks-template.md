@@ -8,6 +8,13 @@ description: "Task list template for feature implementation"
 **Input**: Design documents from `/specs/[###-feature-name]/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
+**Constitution Compliance**: All tasks MUST adhere to the project constitution:
+- Spec-Driven Development: Tasks derived from approved specs and plans only
+- Agent Behavior: No manual coding by humans, no feature invention beyond spec
+- Phase Governance: No future-phase features in current implementation
+- Technology Constraints: Use approved technology stack (Python, FastAPI, SQLModel, Neon DB)
+- Quality Principles: Maintain clean architecture and separation of concerns
+
 **Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.

@@ -113,3 +113,17 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+## Constitution Compliance *(mandatory)*
+
+### Spec-Driven Development Compliance
+- [ ] Specification follows the required sequence: Constitution → Specs → Plan → Tasks → Implement
+- [ ] All requirements are traceable to approved specifications
+
+### Phase Governance Compliance
+- [ ] Specification does not include features from future phases
+- [ ] Scope is strictly aligned with current phase requirements
+
+### Technology Constraints Compliance
+- [ ] Specification adheres to approved technology stack (Python, FastAPI, SQLModel, Neon DB)
+- [ ] Any deviations from standard stack are explicitly justified and approved
